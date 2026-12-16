@@ -69,8 +69,8 @@ if(isDEV) {
 
 const handlebarsPlugin = handlebars({
   context: {
-    title: 'Telegram Web',
-    description: 'Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.',
+    title: 'Apex-Predators',
+    description: 'Apex-Predators — web messaging client.',
     url: 'https://web.telegram.org/k/',
     origin: 'https://web.telegram.org/'
   }
